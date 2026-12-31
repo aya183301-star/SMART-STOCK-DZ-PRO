@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f4f8;
+  color: #17243a;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+aside {
+  width: 240px;
+  background: #101d35;
+  color: white;
+  padding: 22px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+aside h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+aside small {
+  color: #64b5ff;
+  margin-bottom: 20px;
+}
+
+aside button {
+  border: 0;
+  background: transparent;
+  color: #dce6f5;
+  padding: 13px;
+  text-align: right;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+aside button:hover,
+aside button.active {
+  background: #24466f;
+  color: white;
+}
+
+main {
+  flex: 1;
+  padding: 25px;
+  min-width: 0;
+}
+
+header {
+  background: white;
+  border-radius: 12px;
+  padding: 18px 22px;
+  margin-bottom: 25px;
+  box-shadow: 0 3px 12px #0000000b;
+}
+
+header h1 {
+  margin: 0 0 8px;
+  color: #142b4c;
+}
+
+header span {
+  color: #718096;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+article,
+.panel {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 3px 12px #0000000b;
+}
+
+article h3 {
+  color: #718096;
+  font-size: 15px;
+}
+
+article strong {
+  font-size: 25px;
+  color: #163b68;
+}
+
+.panel input {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 12px;
+  border: 1px solid #d5deea;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+button {
+  cursor: pointer;
+}
+
+.primary {
+  background: #173e6b;
+  color: white;
+  border: 0;
+  padding: 13px 22px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.product {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 13px 0;
+  border-bottom: 1px solid #e8edf3;
+}
+
+.product button {
+  border: 0;
+  color: #b42318;
+  background: #fff0ee;
+  padding: 8px 12px;
+  border-radius: 7px;
+}
+
+@media (max-width: 700px) {
+  .app {
+    display: block;
+  }
+
+  aside {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  aside h2,
+  aside small {
+    grid-column: 1 / -1;
+  }
+
+  main {
+    padding: 14px;
+  }
+
+  header h1 {
+    font-size: 20px;
+  }
+}
